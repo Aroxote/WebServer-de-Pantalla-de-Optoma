@@ -1,0 +1,1043 @@
+/* ---------------------------------------------------------------------------------------------- */
+/* -----| GENERAL |------------------------------------------------------------------------------ */
+/* ---------------------------------------------------------------------------------------------- */
+
+body {
+    padding: 70px 0 0;
+}
+
+body.breadcrumb-fixed {
+    padding-top: 56px;
+}
+
+.container {
+    max-width: 990px;
+    margin-bottom:50px;
+}
+
+button:focus {outline:0;}
+
+
+/* -------------------------------------------------------------------------- */
+/* -----| HEADER |----------------------------------------------------------- */
+/* -------------------------------------------------------------------------- */
+
+#page-navbar {
+    height:50px;
+    display: block;
+    float: left;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    background-color:#2d4070;
+}
+
+#page-navbar-logo {
+    padding-left:16px;
+    padding-bottom:11px;
+    padding-top:12px;
+}
+
+/* ---------------------------------------------------------------------------------------------- */
+/* -----| BREADCRUMB |--------------------------------------------------------------------- */
+/* ---------------------------------------------------------------------------------------------- */
+
+ul#breadcrumbs {
+    height: 48px;
+    line-height: 48px;
+    margin-bottom:0px;
+    padding-left:16px;
+    display:flex;
+}
+
+ul#breadcrumbs li {
+    display: inline;
+    margin-right: 5px;
+}
+
+ul#breadcrumbs li:after {
+    color: #8a8d8f;
+    font-family: 'HelveticaNeue';
+    content:'/';
+    position: absolute;
+}
+
+ul#breadcrumbs li:last-child {
+    color: #415284;
+    font-family: 'HelveticaNeue-Medium';
+    font-size: 14px;
+}
+
+ul#breadcrumbs li a {
+    color: #8a8d8f;
+    font-family: 'HelveticaNeue';
+    font-size: 14px;
+}
+
+ul#breadcrumbs li a:hover {
+    text-decoration: underline;
+}
+
+ul#breadcrumbs li a:active {
+    color: #93a9c9;
+    text-decoration: underline;
+}
+
+/* ---------------------------------------------------------------------------------------------- */
+/* -----| DIALOG-BREADCRUMB |--------------------------------------------------------------------- */
+/* ---------------------------------------------------------------------------------------------- */
+
+ul#dialog-breadcrumbs {
+    list-style-type:none;
+    height: 20px;
+    line-height: 20px;
+    padding:0px;
+    padding-inline-start:0px;
+    margin:0px;
+}
+
+ul#dialog-breadcrumbs li {
+    display: inline;
+    font-size: 12px;
+    margin-right: 5px;
+}
+
+ul#dialog-breadcrumbs li:after {
+    color: #8a8d8f;
+    font-family: 'HelveticaNeue';
+    content:'/';
+    position: absolute;
+}
+
+ul#dialog-breadcrumbs li:last-child:after {
+    content:'';
+}
+
+ul#dialog-breadcrumbs li:last-child {
+    color: #231f20;
+    font-family: 'HelveticaNeue-Medium';
+    font-size: 12px;
+    font-weight: normal;
+}
+
+ul#dialog-breadcrumbs li a {
+    color: #7b7b7b;
+    font-family: 'HelveticaNeue';
+    font-size: 12px;
+    font-weight: normal;
+}
+
+ul#dialog-breadcrumbs li a:hover {
+    text-decoration: underline;
+}
+
+ul#dialog-breadcrumbs li a:active {
+    color: #93a9c9;
+    text-decoration: underline;
+}
+
+.breadcrumb-main-stack {
+    background:url('../img/btn_folder_01_normal.png');
+    width:40px;
+    height:40px;
+    padding:0px;
+    margin-top:4px;
+    border:0px;
+}
+
+.breadcrumb-main-stack:hover {
+    background:url('../img/btn_folder_01_hover.png');
+}
+
+.breadcrumb-main-stack:active {
+    background:url('../img/btn_folder_01_pressed.png');
+}
+
+.breadcrumb-dialog-stack {
+    background:url('../img/btn_folder_01_normal.png');
+    width:40px;
+    height:40px;
+    padding:0px;
+    border:0px;
+}
+
+.breadcrumb-dialog-stack:hover {
+    background:url('../img/btn_folder_01_hover.png');
+}
+
+.breadcrumb-dialog-stack:active {
+    background:url('../img/btn_folder_01_pressed.png');
+}
+
+/* ---------------------------------------------------------------------------------------------- */
+/* -----| CHECKBOX |--------------------------------------------------------------------- */
+/* ---------------------------------------------------------------------------------------------- */
+
+input[type=checkbox] {
+    display:none;
+}
+  
+input[type=checkbox] + .header {
+    background:url('../img/ic_checkbox_01_normal.png');
+    height: 48px;
+    width: 48px;
+    display:inline-block;
+    padding: 0px;
+}
+
+input[type=checkbox]:hover + .header {
+    background: url('../img/ic_checkbox_01_hover.png');
+    height: 48px;
+    width: 48px;
+    display:inline-block;
+    padding: 0px;
+}
+
+input[type=checkbox]:active + .header {
+    background: url('../img/ic_checkbox_01_pressed.png');
+    height: 48px;
+    width: 48px;
+    display:inline-block;
+    padding: 0px;
+}
+
+input[type=checkbox]:checked + .header {
+    background: url('../img/ic_checkbox_01_checked.png');
+    height: 48px;
+    width: 48px;
+    display:inline-block;
+    padding: 0px;
+}
+
+input[type=checkbox]:checked:hover + .header {
+    background: url('../img/ic_checkbox_01_checkedhover.png');
+    height: 48px;
+    width: 48px;
+    display:inline-block;
+    padding: 0px;
+}
+
+input[type=checkbox]:checked:active + .header {
+    background: url('../img/ic_checkbox_01_checkedpressed.png');
+    height: 48px;
+    width: 48px;
+    display:inline-block;
+    padding: 0px;
+}
+
+input[type=checkbox] + .content {
+    background:url('../img/ic_checkbox_01_normal.png');
+    height: 48px;
+    width: 48px;
+    display:inline-block;
+    padding: 0px;
+}
+
+input[type=checkbox]:hover + .content {
+    background: url('../img/ic_checkbox_02_hover.png');
+    height: 48px;
+    width: 48px;
+    display:inline-block;
+    padding: 0px;
+}
+
+input[type=checkbox]:active + .content {
+    background: url('../img/ic_checkbox_02_pressed.png');
+    height: 48px;
+    width: 48px;
+    display:inline-block;
+    padding: 0px;
+}
+
+input[type=checkbox]:checked + .content {
+    background: url('../img/ic_checkbox_01_checked.png');
+    height: 48px;
+    width: 48px;
+    display:inline-block;
+    padding: 0px;
+}
+
+input[type=checkbox]:checked:hover + .content {
+    background: url('../img/ic_checkbox_02_checkedhover.png');
+    height: 48px;
+    width: 48px;
+    display:inline-block;
+    padding: 0px;
+}
+
+input[type=checkbox]:checked:active + .content {
+    background: url('../img/ic_checkbox_02_checkedpressed.png');
+    height: 48px;
+    width: 48px;
+    display:inline-block;
+    padding: 0px;
+}
+
+.custom-checkbox {
+    margin-left:16px !important; 
+    margin-top:0px !important;
+}
+
+/* ---------------------------------------------------------------------------------------------- */
+/* -----| FUNCTION BUTTON |-------------------------------------------------------------------------- */
+/* ---------------------------------------------------------------------------------------------- */
+
+.breadcrumb-function-container {
+    display: flex; 
+    justify-content: space-between;
+}
+
+.function-container {
+    text-align:right;
+    position:relative;
+}
+
+/* ---------------------------------------------------------------------------------------------- */
+/* -----| UPLOAD BUTTON |-------------------------------------------------------------------------- */
+/* ---------------------------------------------------------------------------------------------- */
+.function-upload-fullset {
+    right:192px;
+}
+
+.function-upload-lackset {
+    right:48px;
+}
+
+.function-upload {
+    width:48px;
+    height: 48px;
+    background:url('../img/btn_upload_01_normal.png');
+    border: none;
+}
+
+.function-upload:hover {
+    background:url('../img/btn_upload_01_hover.png');
+}
+
+.function-upload:active {
+    background:url('../img/btn_upload_01_pressed.png');
+}
+
+/* ---------------------------------------------------------------------------------------------- */
+/* -----| NEWFOLDER BUTTON |-------------------------------------------------------------------------- */
+/* ---------------------------------------------------------------------------------------------- */
+
+.function-newfolder-fullset {
+    right:144px;
+}
+
+.function-newfolder-lackset {
+    right:0px;
+}
+
+.function-newfolder {
+    width:48px;
+    height: 48px;
+    background:url('../img/btn_newfolder_01_normal.png');
+    border: none;
+}
+
+.function-newfolder:hover {
+    background:url('../img/btn_newfolder_01_hover.png');
+}
+
+.function-newfolder:active {
+    background:url('../img/btn_newfolder_01_pressed.png');
+}
+
+/* ---------------------------------------------------------------------------------------------- */
+/* -----| COPY BUTTON |-------------------------------------------------------------------------- */
+/* ---------------------------------------------------------------------------------------------- */
+
+.function-copy-fullset {
+    right:96px;
+}
+
+.function-copy-lackset {
+    display:none;
+}
+
+.function-copy {
+    width:48px;
+    height: 48px;
+    background:url('../img/btn_copyto_01_normal.png');
+    border: none;
+}
+
+.function-copy:hover {
+    background:url('../img/btn_copyto_01_hover.png');
+}
+
+.function-copy:active {
+    background:url('../img/btn_copyto_01_pressed.png');
+}
+
+/* ---------------------------------------------------------------------------------------------- */
+/* -----| MOVE BUTTON |-------------------------------------------------------------------------- */
+/* ---------------------------------------------------------------------------------------------- */
+
+.function-move-fullset {
+    right:48px;
+}
+
+.function-move-lackset {
+    display:none;
+}
+
+.function-move {
+    width:48px;
+    height: 48px;
+    background:url('../img/btn_moveto_01_normal.png');
+    border: none;
+}
+
+.function-move:hover {
+    background:url('../img/btn_moveto_01_hover.png');
+}
+
+.function-move:active {
+    background:url('../img/btn_moveto_01_pressed.png');
+}
+
+/* ---------------------------------------------------------------------------------------------- */
+/* -----| DELETE BUTTON |-------------------------------------------------------------------------- */
+/* ---------------------------------------------------------------------------------------------- */
+
+.function-delete-fullset {
+    right:0px;
+}
+
+.function-delete-lackset {
+    display:none;
+}
+
+.function-delete {
+    width:48px;
+    height: 48px;
+    background:url('../img/btn_delete_01_normal.png');
+    border: none;
+}
+
+.function-delete:hover {
+    background:url('../img/btn_delete_01_hover.png');
+}
+
+.function-delete:active {
+    background:url('../img/btn_delete_01_pressed.png');
+}
+
+/* ---------------------------------------------------------------------------------------------- */
+/* -----| SORT BUTTON |-------------------------------------------------------------------------- */
+/* ---------------------------------------------------------------------------------------------- */
+
+.header-sort {
+    width:48px;
+    height:48px;
+    padding:0px;
+    border: none;
+    vertical-align: middle;
+}
+
+.header-sort-unfocus {
+    background:url('../img/btn_filter_01_normal.png');
+}
+
+.header-sort-unfocus:hover {
+    background:url('../img/btn_filter_01_hover.png');
+}
+
+.header-sort-unfocus:active {
+    background:url('../img/btn_filter_01_pressed.png');
+}
+
+.header-sort-descending {
+    background:url('../img/btn_filter_02_normal.png');
+}
+
+.header-sort-descending:hover {
+    background:url('../img/btn_filter_02_hover.png');
+}
+
+.header-sort-descending:active {
+    background:url('../img/btn_filter_02_pressed.png');
+}
+
+.header-sort-ascending {
+    background:url('../img/btn_filter_03_normal.png');
+}
+
+.header-sort-ascending:hover {
+    background:url('../img/btn_filter_03_hover.png');
+}
+
+.header-sort-ascending:active {
+    background:url('../img/btn_filter_03_pressed.png');
+}
+
+/* ---------------------------------------------------------------------------------------------- */
+/* -----| DIRECTORY LISTER |--------------------------------------------------------------------- */
+/* ---------------------------------------------------------------------------------------------- */
+
+#directory-list-header {
+    height:48px;
+    background-color:#f2f2f2;
+    border: 1px solid #d0d3d4;
+    border-radius: 2px 2px 0px 0px;
+}
+
+#directory-list-header .row {
+    display: grid;
+    display: -ms-grid;
+    grid-template-columns:0px 48px 2fr 55px 1fr 2fr 48px 0px;
+    -ms-grid-columns:0px 48px 2fr 55px 1fr 2fr 48px 0px;
+    margin:0px;
+    font-family: 'HelveticaNeue-Medium';
+    font-size: 14px;
+    height:48px;
+    color: #5b6770;
+}
+
+.header-name {
+    margin-left:12px;
+    min-width:20%;
+}
+
+.header-size {
+    margin-left:12px;
+    margin-right:0px;
+    min-width:10%;
+}
+
+.header-date {
+    margin-left:12px;
+    margin-right:0px;
+    min-width:20%;
+}
+
+.header-container {
+    height:48px;
+    display: inline-block;
+}
+
+.header-container:nth-child(1) {
+    -ms-grid-column: 2;
+    grid-column: 2;
+}
+
+.header-container:nth-child(2) {
+    -ms-grid-column: 3;
+    grid-column: 3;
+}
+
+.header-container:nth-child(4) {
+    -ms-grid-column: 5;
+    grid-column: 5;
+}
+
+.header-container:nth-child(5) {
+    -ms-grid-column: 6;
+    grid-column: 6;
+}
+
+#directory-container {
+    border-left: 1px solid #d0d3d4;
+    border-bottom: 1px solid #d0d3d4;
+    border-right: 1px solid #d0d3d4;
+    border-radius: 0px 0px 2px 2px;
+}
+
+#directory-container .row {
+    display: grid;
+    display: -ms-grid;
+    margin:0px;
+    font-family: 'HelveticaNeue';
+    font-size:14px;
+    height:56px;
+    line-height:56px;
+    align-self: center;
+    grid-template-columns:0px 48px 54px 2fr 1fr 2fr 48px 0px;
+    -ms-grid-columns:0px 48px 54px 2fr 1fr 2fr 48px 0px;
+    border-bottom: 1px solid rgba(208, 211, 212, 0.3);
+}
+
+.file-icon {
+    margin-left:12px;
+    margin-right:0px;
+    width:30px;
+    height:30px;
+}
+
+.file-name {
+    display:inline-block; 
+    -ms-grid-column: 4;
+    grid-column: 4;
+    white-space:nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width:305.6px;
+    margin-right:0px;
+}
+
+.folder-name {
+    display:inline-block; 
+    -ms-grid-column: 4;
+    grid-column: 4;
+    white-space:nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width:305.6px;
+    margin-right:0px;
+}
+
+.folder-name:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.folder-name:active {
+    color: #93a9c9;
+    text-decoration: underline;
+}
+
+.file-size {
+    max-width:193px;
+    margin-left:12px;
+    margin-right:0px;
+    display:inline-block; 
+    -ms-grid-column: 5;
+    grid-column: 5;
+}
+
+.file-date {
+    text-overflow: ellipsis;
+    max-width:268.8px;
+    margin-left:12px;
+    margin-right:0px;
+    display:inline-block; 
+    -ms-grid-column: 6;
+    grid-column: 6;
+}
+
+.file-burger {
+    width:48px;
+    height:48px;
+    padding:0px;
+    background: url('../img/btn_more_01_normal.png');
+    border: none;
+}
+
+.file-burger:hover {
+    width:48px;
+    height:48px;
+    padding:0px;
+    background: url('../img/btn_more_01_hover.png');
+    border: none;
+}
+
+.file-burger:active {
+    width:48px;
+    height:48px;
+    padding:0px;
+    background: url('../img/btn_more_01_pressed.png');
+    border: none;
+}
+
+.file-burger-container {
+    display:inline-block; 
+    -ms-grid-column: 7;
+    grid-column: 7; 
+    padding-top:4px;
+}
+
+.file-info-button,
+.web-link-button {
+    display: inline-block;
+    cursor: pointer;
+    margin-left: 100%;
+    padding: 6px 10px !important;
+    position: absolute !important;
+    top: 4px;
+}
+
+.web-link-button i,
+.file-info-button i {
+    color: #999;
+}
+
+/* ---------------------------------------------------------------------------------------------- */
+/* -----| PAGINATION |------------------------------------------------------------------------------- */
+/* ---------------------------------------------------------------------------------------------- */
+
+#pagination-container {
+    margin-top:24px;
+    margin-bottom: 50px;
+    display:flex;
+    justify-content:flex-end;
+}
+
+.paginationjs .paginationjs-pages li {
+    border: none !important;
+    margin-left: 6px;
+}
+
+.paginationjs .paginationjs-pages li > a{
+    width: 40px !important;
+    height: 40px !important;
+    line-height: 40px !important;
+}
+
+.paginationjs .paginationjs-pages li.hover > a{
+    width: 40px !important;
+    height: 40px !important;
+    line-height: 40px !important;
+    border-radius: 2px !important;
+    font-family: 'HelveticaNeue';
+}
+
+.paginationjs .paginationjs-pages li.active > a{
+    width: 40px !important;
+    height: 40px !important;
+    line-height: 40px !important;
+    border-radius: 2px !important;
+    background: #415284 !important;
+    color:#ffffff;
+    font-family: 'HelveticaNeue';
+}
+
+/* -------------------------------------------------------------------------- */
+/* -----| CONTEXT MENU |------------------------------------------------------- */
+/* -------------------------------------------------------------------------- */
+.context-menu-list {
+    width:160px !important;
+    border:0px !important;
+    padding:0px !important;
+    min-width:0px !important;
+}
+
+.context-menu-item {
+    width:128px !important;
+    height:48px !important;
+    line-height:48px !important;
+    padding:0px 16px 0px 16px !important;
+    border-bottom: 1px solid #d0d3d4;
+    font-family: 'HelveticaNeue';
+    font-size: 14px;
+}
+
+.context-menu-item:hover {
+    background-color: rgba(147, 169, 201, 0.25) !important;
+    color: #000000 !important;
+}
+
+.context-menu-item:active {
+    background-color: rgba(147, 169, 201, 0.25) !important;
+    border-radius: 2px;
+    border: solid 1.5px #f2a900;
+}
+
+.context-menu-item-s {
+    display: flex;
+    width:144px !important;
+    height:40px !important;
+    line-height:40px !important;
+    padding:0px 16px 0px 0px !important;
+    border-bottom: 1px solid #d0d3d4;
+    font-family: 'HelveticaNeue';
+    font-size: 12px;
+}
+
+.context-menu-item-s:before {
+    content: ""; 
+	display: block; 
+    left: 0px;
+    width: 40px;
+    height:40px;
+	background-image: url('../img/ic_w_folder_01.png')
+}
+
+/* ---------------------------------------------------------------------------------------------- */
+/* -----| FOOTER |------------------------------------------------------------------------------- */
+/* ---------------------------------------------------------------------------------------------- */
+
+.footer {
+    margin: 20px;
+    text-align: center;
+}
+
+
+/* ---------------------------------------------------------------------------------------------- */
+/* -----| CHECKSUM MODAL |----------------------------------------------------------------------- */
+/* ---------------------------------------------------------------------------------------------- */
+
+#file-info {
+    margin: 0;
+}
+
+#file-info .table-title {
+    font-weight: bold;
+    text-align: right;
+}
+
+#file-info .md5-hash,
+#file-info .sha1-hash {
+    font-family: 'Cutive Mono', monospace, serif;
+}
+
+/* ---------------------------------------------------------------------------------------------- */
+/* -----| PROGRESS-BAR |----------------------------------------------------------------------- */
+/* ---------------------------------------------------------------------------------------------- */
+
+.progress-container {
+    position: absolute;
+    top:  0%;
+    left: 0%;
+    width: 100%;
+    height:100%;
+}
+
+.progress-container-bg {
+    width: 100%;
+    height:100%;
+    opacity:0.6;
+    background-color:#000000;
+}
+
+.progress {
+    position:absolute;
+    width:33%;
+    height:10px;
+    left:50%;
+    transform:translate(-50%, -50%);
+    bottom: calc(50% - 12px);
+    border-radius: 9px;
+    opacity:1 !important;
+    background-color: #d0d3d4;
+    margin: 0px;
+}
+
+.progress-bar-custom {
+    background-color: #415284;
+}
+
+.progress-container-show {
+    display: flex;
+}
+
+.progress-container-close {
+    display: none;
+}
+
+.progress-loading {
+    font-family: 'HelveticaNeue';
+    font-size: 14px;
+    position:absolute;
+    bottom: calc(50% + 12px);
+    left:50%;
+    transform:translate(-50%, -50%);
+    opacity:1 !important;
+    color: #ffffff
+}
+
+.upload-cancel-button {
+    width: 160px;
+    height: 40px;
+    border-radius: 5px;
+    border: solid 1px #415284;
+    background-color: #ffffff;
+    font-family: 'HelveticaNeue';
+    font-size: 14px;
+    color: #415284;
+}
+
+.upload-cancel-button:active {
+    border: solid 1px #f2a900;
+}
+
+.upload-cancel-button:hover {
+    background-color: rgba(147, 169, 201);
+}
+
+.upload-cancel-button-container {
+    position:absolute;
+    top:calc(50% + 50px);
+    left:50%;
+    transform:translate(-50%, -50%);
+}
+
+/* -------------------------------------------------------------------------- */
+/* -----| DIALOG |------------------------------------------------------- */
+/* -------------------------------------------------------------------------- */
+
+.alertify-big-dialog {
+    padding : 0px 16px 0px 16px;
+    height : 411px;
+    width : 400px;
+}
+
+.alertify-big-dialog-header {
+    margin : 16px 0px 0px 0px !important;
+    padding : 0px !important;
+}
+
+.alertify-big-dialog-body {
+    min-width : 368px;
+    min-height : 280px !important;
+    max-height : 280px !important;
+    overflow-x : hidden;
+    padding : 0px 0px 0px 0px;
+}
+
+.alertify-big-dialog-body-cell-image {
+    width : 48px;
+    overflow : hidden;
+    display : inline-block;
+    text-align : center
+}
+
+.alertify-big-dialog-body-cell-text {
+    padding : 0px 6px 0px 10px;
+    width : 252px;
+    overflow : hidden;
+    display : inline-block;
+    white-space : nowrap;
+    text-overflow : ellipsis;
+}
+
+.alertify-big-dialog-footer {
+    margin : 8px 0px 0px 0px
+}
+
+.alertify-small-dialog {
+    padding : 0px 16px 0px 8px;
+    height : auto;
+    width : auto;
+}
+
+.alertify-small-dialog-header {
+    margin : 0px;
+    padding : 0px !important;
+}
+
+.alertify-small-dialog-body {
+    padding : 0px 0px 0px 40px;
+    width : 224px;
+    height : 71px
+}
+
+.alertify-small-dialog-footer {
+    margin : 0px
+}
+
+.alertify-delete {
+    width: 224px;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* -------------------------------------------------------------------------- */
+/* -----| MOBILE-UPLOAD |------------------------------------------------------- */
+/* -------------------------------------------------------------------------- */
+
+.mobile-upload-container {
+    display: none;
+    position: fixed;
+    right: 0px;
+    bottom: 0px;
+    margin: 15px;
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.3);
+}
+.mobile-upload {
+    width:48px;
+    height: 48px;
+    border: 0px;
+    margin: 0px;
+    background:url('../img/btn_upload_02_normal.png')
+}
+
+.mobile-upload:hover {
+    background:url('../img/btn_upload_02_hover.png')
+}
+
+.mobile-upload:active {
+    background:url('../img/btn_upload_02_pressed.png')
+}
+
+/* -------------------------------------------------------------------------- */
+/* -----| RESPONSIVE |------------------------------------------------------- */
+/* -------------------------------------------------------------------------- */
+
+@media (min-width: 768px) and (max-width: 979px) {
+    .container {
+        max-width: 780px;
+    }
+}
+
+@media (max-width: 767px) {
+    .container {
+        max-width: 738px;
+        min-width: 330px;
+    }
+
+    #directory-container .row {
+        grid-template-columns:0px 48px 54px 1fr 48px 0px;
+    }
+
+    .header-container-size {
+        display:none;
+    }
+
+    .header-container-date {
+        display:none;
+    }
+
+    .file-name {        
+        max-width:556px !important;
+    }
+
+    .folder-name {        
+        max-width:556px !important;
+    }
+
+    .file-size {
+        display:none;
+    }
+
+    .file-date {
+        display:none;
+    }
+
+    .alertify-notifier .ajs-message.ajs-pc {
+        width:100vw;
+        min-width:0px !important;
+    }
+
+    .function-upload {
+        display:none;
+    }
+
+    .mobile-upload-container {
+        display:flex;
+    }
+
+    #pagination-container {
+        justify-content:center;
+    }
+
+    #directory-list-header .row {
+        grid-template-columns:0px 48px 1fr 48px 0px;
+    }
+
+    .alertify-big-dialog {
+        width : 344px;
+    }
+
+    .alertify-big-dialog-body {
+        min-width : 312px;
+    }
+
+    .alertify-big-dialog-body-cell-text {
+        width : 212px;
+    }
+}

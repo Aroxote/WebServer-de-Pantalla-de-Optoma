@@ -1,0 +1,13 @@
+const SortType = {
+    "NAME_ASC": 1,
+    "NAME_DES": 2,
+    "SIZE_ASC": 3,
+    "SIZE_DES": 4,
+    "MODIFY_TIME_ASC": 5,
+    "MODIFY_TIME_DES": 6
+}
+
+const ManipulateType = {
+    "CONTEXT": 1,
+    "FUNCTION": 2,
+}

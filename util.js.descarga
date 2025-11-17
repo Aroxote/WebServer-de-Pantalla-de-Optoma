@@ -1,0 +1,81 @@
+function formatBytes(bytes, decimals) {
+    decimals = decimals || 2
+    if (bytes === 0) return '0 Bytes';
+
+    const k = 1024;
+    const dm = decimals < 0 ? 0 : decimals;
+    const sizes = ['Bytes', 'KB', 'MB', 'GB', 'TB', 'PB', 'EB', 'ZB', 'YB'];
+
+    const i = Math.floor(Math.log(bytes) / Math.log(k));
+
+    return parseFloat((bytes / Math.pow(k, i)).toFixed(dm)) + ' ' + sizes[i];
+}
+
+function sort(list, type) {
+    switch (type) {
+        case SortType.NAME_ASC: {
+            return _.sortBy(list, function (element) { return element["name"] })
+        }
+
+        case SortType.NAME_DES: {
+            return _.sortBy(list, function (element) { return element["name"] }).reverse()
+        }
+
+        case SortType.SIZE_ASC: {
+            return _.sortBy(list, function (element) { return element["size"] })
+        }
+
+        case SortType.SIZE_DES: {
+            return _.sortBy(list, function (element) { return element["size`"] }).reverse()
+        }
+
+        case SortType.MODIFY_TIME_ASC: {
+            return _.sortBy(list, function (element) { return element["last"] })
+        }
+
+        case SortType.MODIFY_TIME_DES: {
+            return _.sortBy(list, function (element) { return element["last"] }).reverse()
+        }
+    }
+}
+
+function getFileTypeIcon(ext) {
+    let type = Mimoza.getMimeType(ext) || ext
+    if (type.indexOf('video') > -1) {
+        return "img/img_w_file_img01_normal.png"
+    } else if (type.indexOf('audio') > -1) {
+        return "img/img_w_file_video_normal.png"
+    } else if (type.indexOf('pdf') > -1) {
+        return "img/img_w_file_pdf_normal.png"
+    } else {
+        switch (ext) {
+            case "3fr": case "arw": case "cr2": case "crw": case "dcr": case "dng": case "erf": case "kdc": case "mef": case "mos":
+            case "mrw": case "nef": case "nrw": case "orf": case "pef": case "r3d": case "raf": case "rw2": case "rw1": case "sr2":
+            case "x3f":
+                return "img/img_w_file_img01_normal.png"
+            case "ai": case "dcs": case "eps": case "svg": case "svgz":
+                return "img/img_w_file_img02_normal.png"
+            case "bmp": case "gif": case "heic": case "jpeg": case "jpg": case "ppm": case "ps":
+                return "img/img_w_file_img03_normal.png"
+            case "dwg":
+                return "img/img_w_file_img04_normal.png"
+            case "png":
+                return "img/img_w_file_img05_normal.png"
+            case "csv": case "doc": case "docm": case "odt": case "pages": case "ps": case "rtf": case "xd":
+                return "img/img_w_file_doc01_normal.png"
+            case "numbers": case "ods": case "xls": case "xlsx":
+                return "img/img_w_file_doc02_normal.png"
+            case "otf": case "ttf":
+                return "img/img_w_file_doc03_normal.png"
+            case "sketch":
+                return "img/img_w_file_doc04_normal.png"
+            case "key": case "keynote": case "ppt": case "pptm": case "pptx":
+                return "img/img_w_file_doc05_normal.png"
+            case "zip": case "rar":
+                return "img/img_w_file_zip_normal.png"
+            default:
+                return "img/img_w_file_unknown_normal.png"
+
+        }
+    }
+}

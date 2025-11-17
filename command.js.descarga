@@ -1,0 +1,19 @@
+const Command = {
+    DIRECTORY: "cmd_directory",
+    UPLOAD_START: "cmd_upload_start",
+    UPLOAD_END: "cmd_upload_end",
+    UPLOAD_ERROR: "cmd_upload_error",
+    UPLOAD_PROGRESS: "cmd_upload_progress",
+    UPLOAD_CANCEL: "cmd_upload_cancel",
+    ZIP: "cmd_zip",
+    UNZIP: "cmd_unzip",
+    MK_DIR: "cmd_make_folder",
+    RENAME: "cmd_rename",
+    MOVE: "cmd_move",
+    COPY: "cmd_copy",
+    DELETE: "cmd_delete",
+    REFRESH: "cmd_refresh",
+    ALL_FOLDER: "cmd_all_folder",
+    DIALOG_DIRECTORY: "cmd_dialog_directory",
+    DOWNLOAD_PATH: "cmd_download_path"
+}
